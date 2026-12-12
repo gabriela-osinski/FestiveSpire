@@ -13,11 +13,11 @@ Also on the Steam Workshop: https://steamcommunity.com/sharedfiles/filedetails/?
 
 ## Why download it here?
 
-Every new version of a Slay the Spire 2 mod has to be approved by hand before Steam releases it, and that review can take a long time. This page has the **latest version (1.2.0)**, so you can use it right away.
+Every new version of a Slay the Spire 2 mod has to be approved by hand before Steam releases it, and that review can take a long time. This page has the **latest version (1.2.1)**, so you can use it right away.
 
 ## How to install (English)
 
-1. Download **FestiveSpire-1.2.0.zip** from the **Releases** section of this page.
+1. Download **FestiveSpire-1.2.1.zip** from the **Releases** section of this page.
 2. Open the game folder. In Steam, right-click **Slay the Spire 2** > **Manage** > **Browse local files**.
 3. If there is no `mods` folder there, create one.
 4. Extract the zip into the `mods` folder. You should end up with `Slay the Spire 2\mods\FestiveSpire\`, and the files `FestiveSpire.json`, `FestiveSpire.dll` and the `.pck` files should be directly inside that folder.
@@ -31,7 +31,7 @@ Every new version of a Slay the Spire 2 mod has to be approved by hand before St
 
 ## Como instalar (Português)
 
-1. Baixe o **FestiveSpire-1.2.0.zip** na seção **Releases** desta página.
+1. Baixe o **FestiveSpire-1.2.1.zip** na seção **Releases** desta página.
 2. Abra a pasta do jogo. Na Steam, clique com o botão direito em **Slay the Spire 2** > **Gerenciar** > **Explorar arquivos locais**.
 3. Se não existir uma pasta `mods` ali, crie uma.
 4. Extraia o zip dentro da pasta `mods`. O resultado deve ser `Slay the Spire 2\mods\FestiveSpire\`, com os arquivos `FestiveSpire.json`, `FestiveSpire.dll` e os `.pck` direto dentro dessa pasta.
@@ -44,6 +44,9 @@ Every new version of a Slay the Spire 2 mod has to be approved by hand before St
 **Observação:** com qualquer mod instalado, o jogo usa saves separados para o modo com mods.
 
 ## Changes / Mudanças
+
+**1.2.1**
+- Fixed bugs. / Bugs corrigidos.
 
 **1.2.0**
 - Fixed bugs. / Bugs corrigidos.
